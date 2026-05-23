@@ -1,0 +1,13 @@
+openai
+httpx
+python-dotenv
+langchain-openai
+tiktoken
+chromadb
+pypdf
+langchain
+langchain-core
+langgraph
+mlflow
+streamlit
+watchdog
